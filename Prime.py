@@ -6,6 +6,6 @@ for i in range(1, num + 1):
         count += 1
 
 if count == 2:
-    print("Prime Number")
+    print("Prime Number!")
 else:
-    print("Not Prime Number")
+    print("Not Prime Number!")
