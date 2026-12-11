@@ -88,6 +88,7 @@ print(greet("Python"))
 - OOP
 - File Handling
 - Exception Handling
+- Pands
 
 ---
 
