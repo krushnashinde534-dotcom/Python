@@ -4,4 +4,4 @@ seconds = int(input("Enter seconds to count down: "))
 for i in range(seconds, 0, -1):
     print(i)
     time.sleep(1)
-print("Time's up man!")
+print("Time's up man! Please Enter the next time in seconds to count down: ")
