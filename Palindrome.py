@@ -1,4 +1,4 @@
-num = 121
+num = 151
 text = str(num)
 reverse_text = text[::-1]
 if text == reverse_text:
