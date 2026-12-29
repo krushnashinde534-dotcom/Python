@@ -60,8 +60,6 @@ Python-Project/
 ```bash
 git clone https://github.com/krushnashinde534-dotcom/Python.git
 
-cd YOUR_REPOSITORY
-
 python main.py
 ```
 
