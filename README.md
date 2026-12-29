@@ -58,7 +58,7 @@ Python-Project/
 # ▶️ Run the Project
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/krushnashinde534-dotcom/Python.git
 
 cd YOUR_REPOSITORY
 
@@ -145,3 +145,4 @@ If you found this project helpful:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C853,100:00BCD4&height=120&section=footer"/>
 
 </div>
+<p>Shinde Krushna </p>
