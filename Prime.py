@@ -1,4 +1,4 @@
-num = 57
+num = 73 # Only Prime numbers
 count = 0
 
 for i in range(1, num + 1):
